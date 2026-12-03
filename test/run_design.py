@@ -46,7 +46,7 @@ def run_design(design_struct, max_ticks, command_prepend=None, command_append=No
     # run the executable
     if backend == 'fcsim':
         base_dir = get_ftlib_dir()
-        exec_path = base_dir / 'fcsim' / 'run_single_design'
+        exec_path = base_dir / 'fcsim' / 'run_single_design_fsin_emu'
     else:
         exec_path = get_ftlib_dir() / 'bin' / 'run_single_design'
     command_prepend = command_prepend or []
